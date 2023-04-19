@@ -57,7 +57,11 @@ Se suben los cambios al repo (se puede subir mas de un commit)
 
 Para ver como generar ese token PAT ver https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
 
-# 4) Hacer el merge con la rama principal "main"
+# 4) El cambio debe ser revisado y aprobado
+
+La rama "main" esta protegida y requiere al menos que otros 3 integrantes del grupo (diferentes del que hizo las modificaciones) hagan un review del código en el enlace "View reviewed changes" del pull-request.
+
+# 5) Hacer el merge con la rama principal "main"
 
 Entar al [repo en Github](https://github.com/marioG130/ISPC-ProgramadorWeb-PI) al enlace donde está la [cantidad de branchs](https://github.com/marioG130/ISPC-ProgramadorWeb-PI/branches), y debe aparecer la rama particular (aparece dos veces, como una rama del usuario y como una rama activa). Apretar el botón "New pull request" en cualquiera de esas dos. Nos pasará a una pantalla donde el título es lo mismo que pusimos en el commit (se puede editar, pero mejor dejarlo asi), se pueden agregar comentarios a este pull-request, y apretar el botón "Create pull request".
 
@@ -70,7 +74,7 @@ Para verificar que todo esté bien, entar al [repo en Github](https://github.com
 Finalmente, la rama que usé se puede opcionalmente borrar (si no voy a trabajar mas en esa issue). Para hacerlo, ir al enlace de las [ramas](https://github.com/marioG130/ISPC-ProgramadorWeb-PI/branches) y apretar el ultimo iconito de Trash. Alternativamente, se puede entrar en el pull-request (cerrado) que corresponde y apretar el botón "Delete branch".
 
 
-# 5) Volver a la rama principal y actualizarla en local
+# 6) Volver a la rama principal y actualizarla en local
 
 Al final, para que nos quede todo bien en nuestra computadora local:
 
