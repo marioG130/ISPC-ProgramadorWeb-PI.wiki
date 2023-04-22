@@ -18,5 +18,7 @@ En la misma realizamos lo siguiente:
 6. Establecimos lineamientos para manejarnos en Github y como integrar las branchs.
 7. Compartimos enlaces de angular, platzi y programación orientada a objetos.
 8. Coordinamos reunirnos los sábados a las 11 hs y los martes a las 21:30 hs. 
+
+
 ![Pila completa 66 _ Conoce a Jitsi - Google Chrome 18_4_2023 22_08_28](https://user-images.githubusercontent.com/106987139/233762672-8e575288-e82e-4b9a-b83c-49caa4562aa7.png)
 
