@@ -1,7 +1,6 @@
 # **Registro de meetings**
 ## **Sprint Planning**
 Siendo las 11 del día 15 de abril de 2023 se realiza la primera reunión del grupo “Óptica TeMiro” para poder llevar a cabo el Sprint planning del Sprint 0.
-
 A la misma asisten Mariano, Gonzalo, Tatiana, Mario, Fernanda y Alejandro, no pudiendo asistir Leandro  y Noelia. 
 
 En la primera parte de dicha reunión se repasaron algunas cuestiones del proyecto trabajado el año anterior, sobre todo para poner al tanto a los nuevos integrantes del grupo y las tareas que se realizarán en el sprint 0.
