@@ -6,9 +6,9 @@ Mario se encargará de realizar el commit inicial, usando como base el proyecto 
 Se acordó la necesidad de analizar y plantear las Historias de Usuarios y Tareas dependientes de las US. Fernanda y Mariano se encargarán de incorporarlas en el repositorio remoto GitHub (Issues y Milestones). Fernanda y Alejandro pasarán en limpio y compartirán con el grupo lo registrado en la reunión. 
 Acordamos reunirnos el próximo martes a las 21:30 hs, luego de lo cual y siendo las 12:00 se da por finalizada la reunión.
 
-# DAILY SCRUM
+# DAILY SCRUM MEETING
 ### MARTES 18 DE ABRIL
-Siendo las 21:30 hs del día 18 de Abril de 2023 se realiza la Daily Scrum del Equipo "Óptica TeMiro". La misma finalizó a las 22:20hs, participaron todos los integrantes del Team: Mariano, Mario, Tatiana, Gonzalo, Noelia, Leandro, Alejandro y Fernanda.
+Siendo las 21:30 hs del día 18 de Abril de 2023 se realiza la Daily Scrum Meeting. La misma finalizó a las 22:20hs, participaron todos los integrantes del Equipo: Mariano, Mario, Tatiana, Gonzalo, Noelia, Leandro, Alejandro y Fernanda.
 En la misma realizamos lo siguiente:
 1. Controlamos que se hayan realizado las tareas propuestas en la Sprint Planning del día sábado 15 de Abril.
 2. Corregimos el formato de nombres de la lista de integrantes del Team.
