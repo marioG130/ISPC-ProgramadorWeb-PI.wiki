@@ -6,7 +6,8 @@ A la misma asisten Mariano, Gonzalo, Tatiana, Mario, Fernanda y Alejandro, no pu
 
 En la primera parte de dicha reunión se repasaron algunas cuestiones del proyecto trabajado el año anterior, sobre todo para poner al tanto a los nuevos integrantes del grupo y las tareas que se realizarán en el sprint 0.
 
-En la segunda parte de la reunión se acordaron las formas en las que se llevarán a cabo las tareas y sus responsables, quienes en caso de necesitarlo pedirán ayuda al grupo para completar las mismas. 
+En la segunda parte de la reunión se acordaron las formas en las que se llevarán a cabo las tareas y sus responsables, quienes en caso de necesitarlo pedirán ayuda al grupo para completar las mismas.
+ 
 Se estableció que Urbina, Tatiana A. M. será el Scrum Master de este sprint. 
 Se propuso y aceptó la utilización de Staruml (v5.1.0) para crear los diagramas UML. 
 Luego de revisar la documentación IEEE830 (para revisar si han cumplimentado todos los requerimientos previos), Mariano revisará que los requerimientos y las historias de usuario sean coherentes con lo realizado y lo que se necesita y realizará las modificaciones necesarias para poder retomar y seguir documentando los avances en la nueva etapa. Se pide que cada uno analice los requerimientos necesarios para esta nueva etapa y poder desarrollar el e-commerce.
