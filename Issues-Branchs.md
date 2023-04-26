@@ -9,10 +9,10 @@ Para ello hacer click en la issue del proyecto, ahi muestra un resumen, ir al li
 
 # 3) Trabajar sobre la rama
 
-A continuación se describen los comandos para trabajar en consola local en nuestras computadoras. Cuando se empieza a trabajar en la issue es importante estar ubicados en la rama principal y hacer un **pull** antes de pasarse a la rama particular. Si se vuelve a trabajar otro dia en el mismo tema, antes de subir los cambios, igualmente conviene volver a traer la "main" por las dudas otro compañero haya hecho cambios que afecten en lo que estoy trabajando.
+A continuación se describen los comandos para trabajar en consola local en nuestras computadoras. Cuando se empieza a trabajar en la issue es importante estar ubicados en la rama de desarrollo "develop" y hacer un **pull** antes de pasarse a la rama particular. Si se vuelve a trabajar otro dia en el mismo tema, antes de subir los cambios, igualmente conviene volver a traer la "develop" por las dudas otro compañero haya hecho cambios que afecten en lo que estoy trabajando.
 
     $ cd <al directorio base donde se ubica el repo>
-    $ git checkout main
+    $ git checkout develop
     $ git pull
     $ git status
         En la rama main
@@ -22,7 +22,8 @@ A continuación se describen los comandos para trabajar en consola local en nues
 En lo que sigue se usa el ejemplo de la tarea "56-tk03-2-.....", eso será diferente en cada caso, igualmente verificar siempre que se está trabajando sobre la issue correcta, ya que en algún momento pueden haber varias ramas particulares que estén activas.
 
     $ git branch
-        * main
+        * develop
+        main
         56-tk03-2-estructura-general
 
     $ git checkout 56-tk03-2-estructura-general
@@ -36,6 +37,7 @@ En lo que sigue se usa el ejemplo de la tarea "56-tk03-2-.....", eso será difer
 
     $ git branch
         * 56-tk03-2-estructura-general
+        develop
         main
 
 Se hacen todos los cambios deseados en los archivos:
@@ -59,12 +61,7 @@ Para ver como generar ese token PAT ver https://docs.github.com/en/authenticatio
 
 # 4) El cambio debe ser revisado y aprobado
 
-En este momento, los cambios que se hicieron solamente están en esa rama '56-tk03-2-.....'. Para que pasen a la rama "main" es necesario que se haga un pull-request. Para ello, entar al [repo en Github](https://github.com/marioG130/ISPC-ProgramadorWeb-PI) al enlace donde está la [cantidad de branchs](https://github.com/marioG130/ISPC-ProgramadorWeb-PI/branches), y debe aparecer la rama particular (aparece dos veces, como una rama del usuario y como una rama activa). Apretar el botón "New pull request" en cualquiera de esas dos. Nos pasará a una pantalla donde el título es lo mismo que pusimos en el commit (se puede editar, pero mejor dejarlo asi), se pueden agregar comentarios a este pull-request, y apretar el botón "Create pull request".
-
-La rama "main" esta protegida y requiere al menos que otros 3 integrantes del grupo (diferentes del que hizo las modificaciones) hagan un review del código en el enlace "View reviewed changes" del pull-request.
-
-
-# 5) Hacer el merge con la rama principal "main"
+En este momento, los cambios que se hicieron solamente están en esa rama '56-tk03-2-.....'. Para que pasen a la rama "develop" es necesario que se haga un pull-request. Para ello, entar al [repo en Github](https://github.com/marioG130/ISPC-ProgramadorWeb-PI) al enlace donde está la [cantidad de branchs](https://github.com/marioG130/ISPC-ProgramadorWeb-PI/branches), y debe aparecer la rama particular (aparece dos veces, como una rama del usuario y como una rama activa). Apretar el botón "New pull request" en cualquiera de esas dos. Nos pasará a una pantalla donde el título es lo mismo que pusimos en el commit (se puede editar, pero mejor dejarlo asi), se pueden agregar comentarios a este pull-request, y apretar el botón "Create pull request".
 
 Entar al [repo en Github](https://github.com/marioG130/ISPC-ProgramadorWeb-PI) al tercer enlace superior "Pull requests". Debe aparecer este nuevo "pull request" con el título del commit, entrar al mismo. Debe verse el mensaje **"This branch has no conflicts with the base branch"** (sino consultar al grupo). Si todo esta bien apretar el botón "Merge pull request". Luego el boton "Confirm merge", y debe terminar con el mensaje "Pull request successfully merged and closed".
 
@@ -72,15 +69,24 @@ El pull request fue cerrado, se pueden ver todos los [pull request cerrados](htt
 
 Para verificar que todo esté bien, entar al [repo en Github](https://github.com/marioG130/ISPC-ProgramadorWeb-PI) al enlace donde está la [cantidad de commits](https://github.com/marioG130/ISPC-ProgramadorWeb-PI/commits/main) y verificar que con mi usuario aparezcan 2 commits: el primero con los cambios que hice (con el comentario que puse en el commit) y el ultimo con el "Merge pull request". 
 
-Finalmente, la rama que usé se puede opcionalmente borrar (si no voy a trabajar mas en esa issue). Para hacerlo, ir al enlace de las [ramas](https://github.com/marioG130/ISPC-ProgramadorWeb-PI/branches) y apretar el ultimo iconito de Trash. Alternativamente, se puede entrar en el pull-request (cerrado) que corresponde y apretar el botón "Delete branch".
+Finalmente, la rama que usé se puede opcionalmente borrar (si no voy a trabajar mas en esa issue). Para hacerlo, ir al enlace de las [ramas](https://github.com/marioG130/ISPC-ProgramadorWeb-PI/branches) y apretar el ultimo iconito de Trash. Alternativamente, se puede entrar en el pull-request (cerrado) que corresponde y apretar el botón "Delete branch". En el repo local (en nuestra computadora) esa rama todavía existe, si se quiere borrar hay que hacer un "git branch -d nnnnn".
 
 
-# 6) Volver a la rama principal y actualizarla en local
+# 5) Hacer el merge con la rama principal "main"
+
+Hay que hacer un nuevo pull-request para la incorpooración de cambios de "develop" a "main".
+
+La rama "main" esta protegida y requiere al menos que otros 3 integrantes del grupo (diferentes del que hizo las modificaciones) hagan un review del código en el enlace "View reviewed changes" del pull-request.
+
+Entar al [repo en Github](https://github.com/marioG130/ISPC-ProgramadorWeb-PI) al tercer enlace superior "Pull requests". Debe aparecer este nuevo "pull request" con el título del commit, entrar al mismo. Debe verse el mensaje **"This branch has no conflicts with the base branch"** (sino consultar al grupo). Si todo esta bien apretar el botón "Merge pull request". Luego el boton "Confirm merge", y debe terminar con el mensaje "Pull request successfully merged and closed".
+
+
+# 6) Volver a la rama "develop" y actualizarla en local
 
 Al final, para que nos quede todo bien en nuestra computadora local:
 
     $ cd <al directorio base donde se ubica el repo>
-    $ git checkout main
+    $ git checkout develop
     $ git pull                <-- debe traer los 2 ultimos commits (lo que hice y el merge)
     $ git status
 
