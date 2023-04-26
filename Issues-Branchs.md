@@ -90,13 +90,13 @@ Al final, para que nos quede todo bien en nuestra computadora local:
     $ git pull                <-- debe traer los 2 ultimos commits (lo que hice y el merge)
     $ git status
 
-Opcionalmente puede convenir borrar las ramas de trabajo local (que ya no se van a usar). Por ejemplo, a continuación hay dos ramas extras en local que ya fueron subidas anteriomente, ahora se borran, y al final solo queda la rama "main":
+Opcionalmente puede convenir borrar las ramas de trabajo local (que ya no se van a usar). Por ejemplo, a continuación hay dos ramas extras en local que ya fueron subidas anteriomente, ahora se borran, y al final solo queda activa la rama "develop":
 
     $ git branch
         43-tk13-3-modelo-bbdd-para-el-historial-de-usuario
         56-tk03-2-estructura-general-del-sitio
-        * main
+        * develop
     $ git branch -d 43-tk13-3-modelo-bbdd-para-el-historial-de-usuario
     $ git branch -d 56-tk03-2-estructura-general-del-sitio
     $ git branch
-        * main
+        * develop
