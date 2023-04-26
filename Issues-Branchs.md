@@ -59,11 +59,12 @@ Para ver como generar ese token PAT ver https://docs.github.com/en/authenticatio
 
 # 4) El cambio debe ser revisado y aprobado
 
+En este momento, los cambio que se hicieron solamente están en esa rama '56-tk03-2-.....'. Para que pasen a la rama "main" es necesario que se haga un pull-request. Para ello, entar al [repo en Github](https://github.com/marioG130/ISPC-ProgramadorWeb-PI) al enlace donde está la [cantidad de branchs](https://github.com/marioG130/ISPC-ProgramadorWeb-PI/branches), y debe aparecer la rama particular (aparece dos veces, como una rama del usuario y como una rama activa). Apretar el botón "New pull request" en cualquiera de esas dos. Nos pasará a una pantalla donde el título es lo mismo que pusimos en el commit (se puede editar, pero mejor dejarlo asi), se pueden agregar comentarios a este pull-request, y apretar el botón "Create pull request".
+
 La rama "main" esta protegida y requiere al menos que otros 3 integrantes del grupo (diferentes del que hizo las modificaciones) hagan un review del código en el enlace "View reviewed changes" del pull-request.
 
-# 5) Hacer el merge con la rama principal "main"
 
-Entar al [repo en Github](https://github.com/marioG130/ISPC-ProgramadorWeb-PI) al enlace donde está la [cantidad de branchs](https://github.com/marioG130/ISPC-ProgramadorWeb-PI/branches), y debe aparecer la rama particular (aparece dos veces, como una rama del usuario y como una rama activa). Apretar el botón "New pull request" en cualquiera de esas dos. Nos pasará a una pantalla donde el título es lo mismo que pusimos en el commit (se puede editar, pero mejor dejarlo asi), se pueden agregar comentarios a este pull-request, y apretar el botón "Create pull request".
+# 5) Hacer el merge con la rama principal "main"
 
 Entar al [repo en Github](https://github.com/marioG130/ISPC-ProgramadorWeb-PI) al tercer enlace superior "Pull requests". Debe aparecer este nuevo "pull request" con el título del commit, entrar al mismo. Debe verse el mensaje **"This branch has no conflicts with the base branch"** (sino consultar al grupo). Si todo esta bien apretar el botón "Merge pull request". Luego el boton "Confirm merge", y debe terminar con el mensaje "Pull request successfully merged and closed".
 
