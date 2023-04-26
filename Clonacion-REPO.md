@@ -16,3 +16,13 @@ Se describen a continuación los comandos necesarios para inicializar el en repo
         Tu rama está actualizada con 'origin/main'.
         nada para hacer commit, el árbol de trabajo está limpio
 
+Para ver las otras ramas remotas:
+
+    $ git branch -a
+        * main
+        remotes/origin/HEAD -> origin/main
+        remotes/origin/develop
+        remotes/origin/feature
+        remotes/origin/main
+
+
