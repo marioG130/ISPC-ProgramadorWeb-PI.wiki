@@ -15,15 +15,14 @@ A continuación se describen los comandos para trabajar en consola local en nues
     $ git checkout develop
     $ git pull
     $ git status
-        En la rama main
-        Tu rama está actualizada con 'origin/main'.
+        En la rama develop
+        Tu rama está actualizada con 'origin/develop'.
         nada para hacer commit, el árbol de trabajo está limpio
 
 En lo que sigue se usa el ejemplo de la tarea "56-tk03-2-.....", eso será diferente en cada caso, igualmente verificar siempre que se está trabajando sobre la issue correcta, ya que en algún momento pueden haber varias ramas particulares que estén activas.
 
     $ git branch
         * develop
-        main
         56-tk03-2-estructura-general
 
     $ git checkout 56-tk03-2-estructura-general
@@ -38,7 +37,6 @@ En lo que sigue se usa el ejemplo de la tarea "56-tk03-2-.....", eso será difer
     $ git branch
         * 56-tk03-2-estructura-general
         develop
-        main
 
 Se hacen todos los cambios deseados en los archivos:
 
