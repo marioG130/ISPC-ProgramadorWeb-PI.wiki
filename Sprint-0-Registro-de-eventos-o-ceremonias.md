@@ -47,3 +47,4 @@ Para el Sprint 1 se estableció que Mariano Delfino sea el scrum master. Se tom�
 Se establecieron los roles principales de cada uno, si bien todos estarán atentos a cada parte del proyecto, para la parte de front-end Gonzalo y Noelia serán los responsables, para la parte de back-end Mario y Tatiana mientras que para la documentación Fernanda y Alejandro serán los encargados.
 Siendo las 12:15 se da por finalizada la reunión, confirmándose la siguiente para el martes a las 21:30 horas.
 
+![22 de Abril1](https://user-images.githubusercontent.com/106089568/234434966-267125bf-465f-4065-afb1-bf9b9a42d4ea.png)
