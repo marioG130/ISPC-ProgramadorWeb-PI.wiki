@@ -10,6 +10,6 @@ Sitio Web de la "Óptica Temiro" operativo en [GitHub Pages](https://mariog130.g
 
 [Instrucciones para clonación inicial del repo](../blob/develop/Documentacion/Instructivos/clonacion-inicial.md)
 
-[[Instrucciones para trabajar con ISSUES y BRANCHS|Issues-Branchs]]
+[Instrucciones para trabajar con ISSUES y BRANCHS](../blob/develop/Documentacion/Instructivos/issues-branchs.md)
 
-[[Instrucciones para inicializar la Base de Datos|Inicializar-DataBase]]
+[Instrucciones para inicializar la Base de Datos](../blob/develop/Documentacion/Instructivos/basedatos-inicial.md)
