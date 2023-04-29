@@ -15,7 +15,7 @@ Fernanda y Alejandro pasarán en limpio y compartirán con el grupo lo registrad
 Acordamos reunirnos el próximo martes a las 21:30 hs, luego de lo cual y siendo las 12:00 se da por finalizada la reunión.
 
 
-# DAILY SCRUM MEETING 1
+# DAILY SCRUM MEETING 
 ### MARTES 18 DE ABRIL
 Siendo las 21:30 hs del día 18 de Abril de 2023 se realiza la Daily Scrum Meeting. La misma finalizó a las 22:20hs, participaron todos los integrantes del Equipo: Mariano, Mario, Tatiana, Gonzalo, Noelia, Leandro, Alejandro y Fernanda.
 En la misma realizamos lo siguiente:
