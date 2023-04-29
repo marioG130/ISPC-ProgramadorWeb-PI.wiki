@@ -1,5 +1,5 @@
 # DAILY SCRUM MEETING 1
-## REUNIÓN DEL DÍA MARTES 25/04/23
+## MARTES 25/04/23
 Horario de Comienzo 21:30hs - Horario de Finalización 22:28hs
 
 Participantes: MARIANO, MARIO, TATIANA, GONZALO, NOELIA, ALEJANDRO Y FERNANDA.
